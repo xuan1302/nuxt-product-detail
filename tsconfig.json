@@ -1,0 +1,15 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./*"],
+      "@/*": ["./*"],
+      "#components": ["./components"],
+      "#models/*": ["models/*"],
+      "#composables/*": ["./composables/*"]
+    }
+  }
+}
+

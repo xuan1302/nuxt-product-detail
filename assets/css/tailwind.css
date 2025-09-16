@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #__nuxt {
+    height: 100%;
+  }
+  body {
+    @apply bg-white text-[#231F20];
+    font-family: "Roboto", sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md font-medium transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-black text-white hover:bg-gray-800;
+  }
+  .btn-outline {
+    @apply btn border border-gray-300 bg-white hover:bg-gray-50;
+  }
+  .card {
+    @apply rounded-xl bg-white shadow-card;
+  }
+}
